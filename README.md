@@ -7,8 +7,8 @@ Development has moved to **[gsmlg-dev/caddy-plugins](https://github.com/gsmlg-de
 - Build instructions and maintained documentation: [plugin README](https://github.com/gsmlg-dev/caddy-plugins/blob/main/adminui/README.md).
 - The Caddy module ID and existing configuration names are preserved; update Go imports and xcaddy paths when switching.
 
-The new monorepo is currently **private** and requires access. This repository's
-existing source, tags and history remain available as historical references.
+The new monorepo is **public**. This repository's existing source, tags and history
+remain available as historical references.
 Please use the new repository for further development.
 
 ---
