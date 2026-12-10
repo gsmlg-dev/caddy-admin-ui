@@ -1,3 +1,20 @@
+# Moved to caddy-plugins
+
+Development has moved to **[gsmlg-dev/caddy-plugins](https://github.com/gsmlg-dev/caddy-plugins)**.
+
+- New location: [adminui](https://github.com/gsmlg-dev/caddy-plugins/tree/main/adminui).
+- New Go package: `github.com/gsmlg-dev/caddy-plugins/adminui`.
+- Build instructions and maintained documentation: [plugin README](https://github.com/gsmlg-dev/caddy-plugins/blob/main/adminui/README.md).
+- The Caddy module ID and existing configuration names are preserved; update Go imports and xcaddy paths when switching.
+
+The new monorepo is currently **private** and requires access. This repository's
+existing source, tags and history remain available as historical references.
+Please use the new repository for further development.
+
+---
+
+## Historical README
+
 # caddy-admin-ui
 
 Add a caddy http directive to serve a web ui for admin api.
